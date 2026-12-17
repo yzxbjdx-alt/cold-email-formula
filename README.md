@@ -1,8 +1,8 @@
 # Cold Email Formula — make.fun entry
 
-![entry](https://make.fun/badges/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/yzxbjdx-alt/cold-email-formula/entry.svg)
-![rank](https://make.fun/badges/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/yzxbjdx-alt/cold-email-formula/rank.svg)
-![reward](https://make.fun/badges/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/yzxbjdx-alt/cold-email-formula/reward.svg)
+![make.fun contest](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde.svg)
+![rank](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/yzxbjdx-alt/cold-email-formula/rank.svg)
+![reward](https://make.fun/badge/u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde/yzxbjdx-alt/cold-email-formula/reward.svg)
 
 Entry for the make.fun bounty **Cold Email Formula** — a cold email any
 sales team can send:
